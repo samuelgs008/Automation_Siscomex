@@ -13,24 +13,26 @@ e gera um novo Excel com:
 
 ## Tecnologias
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
-![Microsoft Edge](https://img.shields.io/badge/Microsoft%20Edge-0078D7?logo=microsoftedge&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white)
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" height="48">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" height="48">&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Microsoft_Edge_logo_%282019%29.svg" alt="Microsoft Edge" title="Microsoft Edge" height="48">&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" alt="Excel" title="Excel" height="48">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" alt="PowerShell" title="PowerShell" height="48">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg" alt="Claude" title="Claude" height="48">
+</p>
 
-| Tecnologia | Para que serve |
-|---|---|
-| **Python** | Linguagem da automação |
-| **Playwright** | Controla o Edge e faz as consultas usando o login do navegador |
-| **Microsoft Edge** | Onde você entra no Portal Único com o certificado digital |
-| **openpyxl** | Lê a planilha de entrada e gera o Excel de saída |
-| **requests** e **cryptography** | Login direto pela API do portal (modo opcional) |
-| **python-dotenv** | Lê as configurações do arquivo `.env` |
-| **PowerShell** e **.bat** | Atalho de dois cliques e escolha do certificado no Windows |
-| **Portal Único Siscomex** | De onde vêm os dados da DU-E e do conhecimento de embarque (CCT) |
-| **Claude** | IA da Anthropic usada no desenvolvimento |
+| | Tecnologia | Para que serve |
+|:---:|---|---|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="24"> | **Python** | Linguagem da automação |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="24"> | **Playwright** | Controla o Edge e faz as consultas usando o login do navegador |
+| <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Microsoft_Edge_logo_%282019%29.svg" width="24"> | **Microsoft Edge** | Onde você entra no Portal Único com o certificado digital |
+| <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" width="24"> | **openpyxl** | Lê a planilha de entrada e gera o Excel de saída |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="24"> | **requests** e **cryptography** | Login direto pela API do portal (modo opcional) |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="24"> | **python-dotenv** | Lê as configurações do arquivo `.env` |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="24"> | **PowerShell** e **.bat** | Atalho de dois cliques e escolha do certificado no Windows |
+| 🇧🇷 | **Portal Único Siscomex** | De onde vêm os dados da DU-E e do conhecimento de embarque (CCT) |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg" width="24"> | **Claude** | IA da Anthropic usada no desenvolvimento |
 
 ## Instalação (uma vez só)
 
