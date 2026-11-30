@@ -1,0 +1,22 @@
+# Planilhas (dados de clientes) - inclui Book1.xlsx e as saídas
+Book1.xlsx
+*.xlsx
+*.xls
+*.xlsm
+~$*
+
+# Credenciais: certificado digital e senha
+.env
+*.pfx
+*.p12
+*.pem
+*.key
+certificado/
+
+# Saídas da automação
+saida/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
