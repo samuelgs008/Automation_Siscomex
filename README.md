@@ -1,28 +1,31 @@
-# Automação Siscomex — DU-E por NF-e [![Desenvolvido com Claude](https://img.shields.io/badge/Desenvolvido%20com-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai)
+# Siscomex Automation — DU-E lookup by NF-e [![Built with Claude](https://img.shields.io/badge/Built%20with-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai)
 
-Lê as chaves de NF-e de um Excel, busca no Portal Único Siscomex a DU-E de cada uma
-e gera um novo Excel com:
+🇺🇸 **English** | 🇧🇷 [Português](README.pt-BR.md)
 
-- RUC
-- Número da DU-E
-- Data de registro
-- Data de averbação
-- Chave de acesso da DU-E
-- Número, data e tipo do conhecimento de embarque
-- Situação da DU-E
+Reads NF-e keys (Brazilian electronic invoice access keys) from an Excel file, looks up
+the matching DU-E (Brazilian export declaration) for each one on the Portal Único
+Siscomex (Brazil's foreign trade portal), and generates a new Excel file with:
 
-## Sobre o projeto
+- RUC (single cargo reference)
+- DU-E number
+- Registration date
+- Clearance date (averbação)
+- DU-E access key
+- Bill of lading number, date and type
+- DU-E status
 
-Desenvolvi esta automação para resolver um problema real do dia a dia na área de
-despacho aduaneiro (MCS Custom House Brokerage da Maersk): consultar a DU-E de cada
-NF-e era feito à mão, uma por uma, no Portal Único Siscomex.
+## About the project
 
-O repositório não contém nada interno da empresa: nenhum dado de cliente, planilha,
-credencial ou certificado. A automação usa apenas o Portal Único, que é público
-(com login por certificado digital). Ferramenta não oficial, sem vínculo com a
-Receita Federal.
+I built this automation to solve a real, day-to-day problem in customs brokerage
+(Maersk's MCS Custom House Brokerage team): looking up the DU-E for each NF-e was done
+by hand, one at a time, on the Portal Único Siscomex.
 
-## Tecnologias
+This repository contains nothing internal to the company: no customer data,
+spreadsheets, credentials or certificates. The automation only uses the Portal Único,
+which is public (login with a digital certificate). This is an unofficial tool, not
+affiliated with Brazil's Federal Revenue Service (Receita Federal).
+
+## Tech stack
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" height="48">&nbsp;&nbsp;
@@ -33,53 +36,54 @@ Receita Federal.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg" alt="Claude" title="Claude" height="48">
 </p>
 
-| | Tecnologia | Para que serve |
+| | Technology | What it's for |
 |:---:|---|---|
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="24"> | **Python** | Linguagem da automação |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="24"> | **Playwright** | Controla o Edge e faz as consultas usando o login do navegador |
-| <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Microsoft_Edge_logo_%282019%29.svg" width="24"> | **Microsoft Edge** | Onde você entra no Portal Único com o certificado digital |
-| <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" width="24"> | **openpyxl** | Lê a planilha de entrada e gera o Excel de saída |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="24"> | **requests** e **cryptography** | Login direto pela API do portal (modo opcional) |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="24"> | **python-dotenv** | Lê configurações opcionais de um arquivo `.env` |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="24"> | **PowerShell** e **.bat** | Atalho de dois cliques e escolha do certificado no Windows |
-| 🇧🇷 | **Portal Único Siscomex** | De onde vêm os dados da DU-E e do conhecimento de embarque (CCT) |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg" width="24"> | **Claude** | IA da Anthropic usada no desenvolvimento |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="24"> | **Python** | The automation's language |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="24"> | **Playwright** | Drives Edge and runs the lookups using the browser's login session |
+| <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Microsoft_Edge_logo_%282019%29.svg" width="24"> | **Microsoft Edge** | Where you log in to the Portal Único with your digital certificate |
+| <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" width="24"> | **openpyxl** | Reads the input spreadsheet and writes the output Excel file |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="24"> | **requests** and **cryptography** | Direct login through the portal's API (optional mode) |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="24"> | **python-dotenv** | Reads optional settings from a `.env` file |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="24"> | **PowerShell** and **.bat** | Double-click launcher and certificate picker on Windows |
+| 🇧🇷 | **Portal Único Siscomex** | Source of the DU-E and bill of lading (CCT) data |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg" width="24"> | **Claude** | Anthropic's AI, used during development |
 
-## Instalação (uma vez só)
+## Installation (one time only)
 
-Precisa do Python 3.10+ e do Microsoft Edge.
+Requires Python 3.10+ and Microsoft Edge.
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt
 ```
 
-## Como usar
+## Usage
 
-1. Feche a planilha no Excel.
-2. Dê dois cliques em **`Buscar DU-E.bat`** e escolha a planilha.
-3. Abre uma janela do Edge: entre no Portal Único com o seu certificado digital.
-4. Espere terminar, com o Edge aberto. O resultado fica em `saida\<planilha>_DUE_<data>.xlsx`.
+1. Close the spreadsheet in Excel.
+2. Double-click **`Buscar DU-E.bat`** and pick the spreadsheet.
+3. An Edge window opens: log in to the Portal Único with your digital certificate.
+4. Wait for it to finish, keeping Edge open. The result is saved to `saida\<spreadsheet>_DUE_<date>.xlsx`.
 
-A planilha precisa ter a coluna **Número da Nota Fiscal (Chave de acesso)**. A chave
-pode vir com `'` no início e `.` no fim, por exemplo `'4226...900.`; o script limpa sozinho.
+The spreadsheet must have a column named **Número da Nota Fiscal (Chave de acesso)**.
+The key may come with a leading `'` and a trailing `.`, e.g. `'4226...900.`; the script
+cleans it up automatically.
 
-Também dá pra rodar pelo terminal:
+You can also run it from the terminal:
 
 ```powershell
 .venv\Scripts\python buscar_due.py Book1.xlsx
-.venv\Scripts\python buscar_due.py Book1.xlsx --limite 5      # testa com 5 NFs
-.venv\Scripts\python buscar_due.py Book1.xlsx --so-validar    # só confere as chaves
+.venv\Scripts\python buscar_due.py Book1.xlsx --limite 5      # test with 5 NF-es
+.venv\Scripts\python buscar_due.py Book1.xlsx --so-validar    # only validate the keys
 ```
 
-## Bom saber
+## Good to know
 
-- O certificado e a senha **não** ficam no código: o login é feito no próprio Edge.
-- Planilhas e a pasta `saida\` estão no `.gitignore` e não vão para o GitHub.
-- O portal tem limite de acessos por hora (erro `PUCX-ER1001`). Se bater no limite,
-  o script para e grava o que já consultou.
+- Your certificate and password are **not** stored in the code: login happens in Edge itself.
+- Spreadsheets and the `saida\` folder are in `.gitignore` and never reach GitHub.
+- The portal has an hourly request limit (error `PUCX-ER1001`). If you hit it, the
+  script stops and saves what it has already looked up.
 
-## Licença
+## License
 
-[MIT](LICENSE): pode usar, copiar, modificar e distribuir à vontade, desde que mantenha
-o aviso de copyright.
+[MIT](LICENSE): you're free to use, copy, modify and distribute it, as long as you keep
+the copyright notice.
