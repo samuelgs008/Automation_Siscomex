@@ -29,7 +29,7 @@ e gera um novo Excel com:
 | <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Microsoft_Edge_logo_%282019%29.svg" width="24"> | **Microsoft Edge** | Onde você entra no Portal Único com o certificado digital |
 | <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" width="24"> | **openpyxl** | Lê a planilha de entrada e gera o Excel de saída |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="24"> | **requests** e **cryptography** | Login direto pela API do portal (modo opcional) |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="24"> | **python-dotenv** | Lê as configurações do arquivo `.env` |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="24"> | **python-dotenv** | Lê configurações opcionais de um arquivo `.env` |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="24"> | **PowerShell** e **.bat** | Atalho de dois cliques e escolha do certificado no Windows |
 | 🇧🇷 | **Portal Único Siscomex** | De onde vêm os dados da DU-E e do conhecimento de embarque (CCT) |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/claude/claude-original.svg" width="24"> | **Claude** | IA da Anthropic usada no desenvolvimento |
@@ -41,7 +41,6 @@ Precisa do Python 3.10+ e do Microsoft Edge.
 ```powershell
 python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt
-copy .env.example .env
 ```
 
 ## Como usar
@@ -65,6 +64,6 @@ Também dá pra rodar pelo terminal:
 ## Bom saber
 
 - O certificado e a senha **não** ficam no código: o login é feito no próprio Edge.
-- Planilhas, `.env` e a pasta `saida\` estão no `.gitignore` e não vão para o GitHub.
+- Planilhas e a pasta `saida\` estão no `.gitignore` e não vão para o GitHub.
 - O portal tem limite de acessos por hora (erro `PUCX-ER1001`). Se bater no limite,
   o script para e grava o que já consultou.
