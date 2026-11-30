@@ -11,6 +11,17 @@ e gera um novo Excel com:
 - Número, data e tipo do conhecimento de embarque
 - Situação da DU-E
 
+## Sobre o projeto
+
+Desenvolvi esta automação para resolver um problema real do dia a dia na área de
+despacho aduaneiro (MCS Custom House Brokerage da Maersk): consultar a DU-E de cada
+NF-e era feito à mão, uma por uma, no Portal Único Siscomex.
+
+O repositório não contém nada interno da empresa: nenhum dado de cliente, planilha,
+credencial ou certificado. A automação usa apenas o Portal Único, que é público
+(com login por certificado digital). Ferramenta não oficial, sem vínculo com a
+Receita Federal.
+
 ## Tecnologias
 
 <p align="left">
@@ -67,3 +78,8 @@ Também dá pra rodar pelo terminal:
 - Planilhas e a pasta `saida\` estão no `.gitignore` e não vão para o GitHub.
 - O portal tem limite de acessos por hora (erro `PUCX-ER1001`). Se bater no limite,
   o script para e grava o que já consultou.
+
+## Licença
+
+[MIT](LICENSE): pode usar, copiar, modificar e distribuir à vontade, desde que mantenha
+o aviso de copyright.
