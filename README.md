@@ -1,7 +1,5 @@
 # Automação Siscomex — DU-E por NF-e [![Desenvolvido com Claude](https://img.shields.io/badge/Desenvolvido%20com-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai)
 
-> Desenvolvido com a ajuda do [Claude](https://claude.ai), da Anthropic.
-
 Lê as chaves de NF-e de um Excel, busca no Portal Único Siscomex a DU-E de cada uma
 e gera um novo Excel com:
 
@@ -12,6 +10,27 @@ e gera um novo Excel com:
 - Chave de acesso da DU-E
 - Número, data e tipo do conhecimento de embarque
 - Situação da DU-E
+
+## Tecnologias
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
+![Microsoft Edge](https://img.shields.io/badge/Microsoft%20Edge-0078D7?logo=microsoftedge&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=white)
+
+| Tecnologia | Para que serve |
+|---|---|
+| **Python** | Linguagem da automação |
+| **Playwright** | Controla o Edge e faz as consultas usando o login do navegador |
+| **Microsoft Edge** | Onde você entra no Portal Único com o certificado digital |
+| **openpyxl** | Lê a planilha de entrada e gera o Excel de saída |
+| **requests** e **cryptography** | Login direto pela API do portal (modo opcional) |
+| **python-dotenv** | Lê as configurações do arquivo `.env` |
+| **PowerShell** e **.bat** | Atalho de dois cliques e escolha do certificado no Windows |
+| **Portal Único Siscomex** | De onde vêm os dados da DU-E e do conhecimento de embarque (CCT) |
+| **Claude** | IA da Anthropic usada no desenvolvimento |
 
 ## Instalação (uma vez só)
 
