@@ -76,6 +76,21 @@ You can also run it from the terminal:
 .venv\Scripts\python buscar_due.py Book1.xlsx --so-validar    # only validate the keys
 ```
 
+## Project structure
+
+```
+Automation_Siscomex/
+├── Buscar DU-E.bat        # double-click launcher (Windows)
+├── buscar_due.py          # entry point
+├── requirements.txt
+└── siscomex_due/
+    ├── cli.py             # command-line arguments and overall flow
+    ├── planilha.py        # reads/validates NF-e keys and writes the output Excel
+    ├── due.py             # extracts DU-E fields and runs the lookup loop
+    ├── navegador.py       # drives Edge (Playwright) and calls the portal's routes
+    └── cliente.py         # base client and direct API login (optional mode)
+```
+
 ## Good to know
 
 - Your certificate and password are **not** stored in the code: login happens in Edge itself.

@@ -74,6 +74,21 @@ Também dá pra rodar pelo terminal:
 .venv\Scripts\python buscar_due.py Book1.xlsx --so-validar    # só confere as chaves
 ```
 
+## Estrutura do projeto
+
+```
+Automation_Siscomex/
+├── Buscar DU-E.bat        # atalho de dois cliques (Windows)
+├── buscar_due.py          # ponto de entrada
+├── requirements.txt
+└── siscomex_due/
+    ├── cli.py             # argumentos de linha de comando e fluxo geral
+    ├── planilha.py        # lê/valida as chaves de NF-e e grava o Excel de saída
+    ├── due.py             # extrai os campos da DU-E e faz o loop de consultas
+    ├── navegador.py       # controla o Edge (Playwright) e chama as rotas do portal
+    └── cliente.py         # cliente base e login direto pela API (modo opcional)
+```
+
 ## Bom saber
 
 - O certificado e a senha **não** ficam no código: o login é feito no próprio Edge.

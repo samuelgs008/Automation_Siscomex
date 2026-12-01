@@ -25,7 +25,7 @@ from urllib.parse import urlencode
 from playwright.sync_api import Error as PlaywrightError
 from playwright.sync_api import sync_playwright
 
-from siscomex_client import SemResposta, SessaoInvalida, SiscomexClient, SiscomexErro
+from .cliente import SemResposta, SessaoInvalida, SiscomexClient, SiscomexErro
 
 PORTA_DEPURACAO = 9333
 ESPERA_LOGIN_S = 15 * 60
